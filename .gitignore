@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+.local-bin
+.next
+out
+dist
+.env*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+tsconfig.tsbuildinfo
